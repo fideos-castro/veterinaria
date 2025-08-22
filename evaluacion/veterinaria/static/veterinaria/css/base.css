@@ -1,0 +1,54 @@
+body {
+    font: 1em sans-serif;
+    background-color: #A3B7A6;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.logo{
+    width: 20rem;
+    height: 5rem;
+    position: relative;
+    top: 1.2rem;
+    left: 1rem;
+}
+
+.header{
+    background-color: rgb(124, 151, 209);
+    height: 7rem;
+    width: 80rem;
+    margin: 0;
+    padding: 0;
+    top: -1rem;
+    position: relative;
+    background-color: #dedede;
+    left: -0.5rem;
+}
+
+.titulo{
+    position: relative;
+    text-align: center;
+    top: -4rem;
+}
+
+.footer{
+    background-color: rgb(124, 151, 209);
+    width: 80rem;
+    position: relative;
+    top:183px;
+    height:3.5rem;
+    left: -0.5rem;
+    background-color: #dedede;
+    color: black;
+    padding: 40px 60px;
+    margin-top: 50px;
+
+}
+
+.footer-2{
+    position: relative;
+    left: 33rem;
+    top: -2.5rem;
+    color: black;
+    text-decoration: none;
+}

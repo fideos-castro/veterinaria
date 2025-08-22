@@ -1,0 +1,27 @@
+{% extends 'veterinaria/base.html' %}
+{% load static %}
+
+{% block title %}Home | Hotel Casa Luna{% endblock %}
+
+{% block extra_css %}
+
+
+{% endblock %}
+
+{% block content %}
+        <ul class="menu ms-3">
+            <li><a class="item" href="#">Inicio</a></li>
+            <li><a class="item" href="#">Habitaciones</a></li>
+            <li><a class="item" href="#">Galería</a></li>
+            <li><a class="item" href="#">Reservas</a></li>
+            <li><a class="item" href="#">Perfil</a></li>
+        </ul>
+        <form action="#">
+            <button type="submit" class="cerrar-a" style="color: black;">Cerrar</button>
+        </form>
+{% endblock %}
+
+{% block scripts %}
+{{ block.super }}
+
+{% endblock %}

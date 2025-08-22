@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de sesión</title>
+
+    <link rel="stylesheet" href="{% static 'veterinaria/css/login.css' %}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Forum&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+</head>
+<body>
+    <main>
+        <div class="lado-derecho">
+            <div class="overlay"></div>
+            <div class="formulario">
+                <form method="post">
+                    {% csrf_token %}
+                    <h2 class="titulo-i"><strong>Inicio de Sesión</strong></h2>
+                    <div class="info">
+                        <input type="email" name="correo" placeholder="Usuario" class="data-1" required
+                            style="width: 330px;">
+                        <br>
+                        <input type="password" name="contraseña" placeholder="Contraseña" class="data-2" required
+                            style="width: 330px;">
+                        <div class="botones">
+                            <button type="submit" class="btn btn-azul">Iniciarse</button>
+                            <a href="{% url 'veterinaria:registro'%}" class="btn btn-azul">Registrarse</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+
+

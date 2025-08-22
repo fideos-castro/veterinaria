@@ -1,0 +1,128 @@
+.lado-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-image: url("/static/login/img/img-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.lado-derecho .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Cambia el 0.4 si quieres más o menos oscuridad */
+    z-index: 1;
+}
+
+/* Todo el contenido encima del overlay */
+.lado-derecho > *:not(.overlay) {
+    position: relative;
+    z-index: 2;
+}
+
+.titulo-i{
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+    position: absolute;
+    top: -70px;
+    left: 160px;
+    width: 200px;
+}
+
+.formulario{
+    width: 500px;
+    background-color: #A3B7A6;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    height: 310px;
+    margin-top: 40px; /* Ajuste para centrar verticalmente */
+}
+
+.l-1 {
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 10px;
+    margin-left: 15px;
+    margin-top: 5px;
+    position: absolute;
+}
+
+.l-2 {
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 10px;
+    margin-left: 270px;
+    margin-top: -26px;
+    position: absolute;
+}
+
+.i-1 {
+    width: 200px;
+    height: 25px;
+    border-radius: 5px;
+    padding: 5px;
+    border: none;
+    background-color: #fff;
+    color: #000;
+    margin-left: 15px;
+    margin-top: 10px;
+    position: absolute;
+}
+
+.i-2 {
+    width: 200px;
+    height: 25px;
+    border-radius: 5px;
+    padding: 5px;
+    border: none;
+    background-color: #ffffff;
+    color: #000;
+    margin-left: 270px;
+    margin-top: -20px;
+    position: absolute;
+}
+
+.btn.btn-danger {
+    background-color: #1565C0;
+    color: rgb(0, 0, 0); 
+    border: none; 
+    padding: 9px 15px; 
+    border-radius: 10px; 
+    cursor: pointer; 
+    margin-left: 200px;
+    margin-top: 40px;
+}
+
+.info {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+.btn-Volver{
+    color: white;
+    border: 2px solid white;
+    border-radius: 100%;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    justify-content: center;
+    position: absolute;
+    right: 1050px;
+    top: -11.5rem;
+}

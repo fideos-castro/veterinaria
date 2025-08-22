@@ -1,0 +1,44 @@
+{% load static %}
+{% load widget_tweaks %}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Inicio de sesión{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'veterinaria/css/registro.css' %}">
+</head>
+
+<body>
+    <main>
+        <div class="contenedor-principal">
+            <div class="lado-derecho">
+
+                <div class="formulario">
+                        {% csrf_token %}
+                        <div class="info">
+                            <h2 class="titulo-i">Registrar datos</h2>
+                            <label for="{{ form.nombre.id_for_label }}" class="l-1">Nombre</label><br>
+                            {{ form.nombre|add_class:"i-1" }}<br>
+
+                            <label for="{{ form.apellido.id_for_label }}" class="l-2">Apellido</label><br>
+                            {{ form.apellido|add_class:"i-2" }}<br>
+
+                            <label for="{{ form.contraseña.id_for_label }}" class="l-1">Contraseña</label><br>
+                            {{ form.contrasena|add_class:"i-1" }}<br>
+
+                            <label for="{{ form.confirmar.id_for_label }}" class="l-2">Confirmar contraseña</label><br>
+                            {{ form.confirmar|add_class:"i-2" }}<br>
+
+                            <button type="submit" class="btn btn-danger">Registrarse</button>
+                        </div>
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

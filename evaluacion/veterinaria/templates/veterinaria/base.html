@@ -1,0 +1,37 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% block title %}Hotel Casa Luna{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'veterinaria/css/base.css' %}">
+</head>
+<body >
+    <header>
+        <div class="header">
+            <img src="{% static 'veterinaria/img/logo.png' %}" alt="logo" class="logo" style="width: 6rem;">
+            <h1 class="titulo"> Tienda de productos para Mascotas: “Garras</h1>
+        </div>
+    </header>
+
+
+    <main> <!-- Contenido principal de la página --> 
+
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="info-footer">
+            <div class="footer-2">
+                <h5><strong>CONTACTO</strong></h5>
+                <ul>
+                    <li><a href="">telefono</a></li>
+                    <li><a href="">correo</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html> 
